@@ -1,0 +1,58 @@
+
+2025-12-19 23:25:04,731 - INFO - Agent invoked
+2025-12-19 23:25:13,887 - INFO - Agent completed successfully
+2025-12-19 23:28:45,056 - INFO - Agent invoked
+2025-12-19 23:28:54,832 - INFO - Searching patient: Ravi Kumar
+2025-12-19 23:28:54,832 - INFO - Checking insurance for P123
+2025-12-19 23:28:54,833 - INFO - Finding slots for Cardiology (next week)
+2025-12-19 23:28:54,833 - INFO - Scheduling appointment for P123
+2025-12-19 23:29:20,920 - INFO - Agent invoked
+2025-12-19 23:29:29,179 - INFO - Searching patient: Ravi Kumar
+2025-12-19 23:29:29,181 - INFO - Checking insurance for P123
+2025-12-19 23:29:29,182 - INFO - Finding slots for Cardiology (next week)
+2025-12-19 23:29:29,183 - INFO - Scheduling appointment for P123
+2025-12-19 23:41:49,973 - INFO - Valid clinical request accepted
+2025-12-19 23:41:49,993 - INFO - Searching patient: Ravi Kumar
+2025-12-19 23:41:49,994 - INFO - Checking insurance for P123
+2025-12-19 23:41:49,995 - INFO - Finding slots for Cardiology (next week)
+2025-12-19 23:41:49,996 - INFO - Scheduling appointment for P123
+2025-12-19 23:42:57,032 - INFO - Valid clinical request accepted
+2025-12-19 23:42:57,034 - INFO - Searching patient: Ravi Kumar
+2025-12-19 23:42:57,034 - INFO - Checking insurance for P123
+2025-12-19 23:42:57,035 - INFO - Finding slots for Cardiology (next week)
+2025-12-19 23:42:57,036 - INFO - Scheduling appointment for P123
+2025-12-19 23:45:35,785 - INFO - Request refused due to invalid intent
+2025-12-19 23:46:15,393 - INFO - Valid clinical request approved
+2025-12-19 23:46:15,394 - INFO - Searching patient: Ravi Kumar
+2025-12-19 23:46:15,395 - INFO - Checking insurance for P123
+2025-12-19 23:46:15,396 - INFO - Finding slots for Cardiology (next week)
+2025-12-19 23:46:15,397 - INFO - Scheduling appointment for P123
+2025-12-19 23:48:49,603 - INFO - Parsed request: {'intent': {'search': True, 'insurance': False, 'slots': False, 'book': False}, 'patient_name': 'John Doe', 'department': None, 'timeframe': None}
+2025-12-19 23:48:49,606 - INFO - Searching patient: John Doe
+2025-12-19 23:49:15,815 - INFO - Parsed request: {'intent': {'search': False, 'insurance': True, 'slots': False, 'book': False}, 'patient_name': 'Ravi Kumar For Cardiology', 'department': 'Cardiology', 'timeframe': None}
+2025-12-19 23:49:15,817 - INFO - Checking insurance for Ravi Kumar For Cardiology (Cardiology)
+2025-12-19 23:50:26,076 - INFO - Parsed request: {'intent': {'search': False, 'insurance': True, 'slots': False, 'book': True}, 'patient_name': 'Ravi Kumar Next Week And Check Insurance Eligibility', 'department': 'Cardiology', 'timeframe': 'next week'}
+2025-12-19 23:50:26,078 - INFO - Checking insurance for Ravi Kumar Next Week And Check Insurance Eligibility (Cardiology)
+2025-12-19 23:50:26,080 - INFO - Booking appointment for PAT123
+2025-12-19 23:53:35,702 - INFO - Parsed request: {'intent': {'search': False, 'insurance': True, 'slots': False, 'book': True}, 'patient_name': 'Ravi Kumar', 'department': 'Cardiology', 'timeframe': 'next week'}
+2025-12-19 23:53:35,705 - INFO - Checking insurance for Ravi Kumar (Cardiology)
+2025-12-19 23:53:35,706 - INFO - Booking appointment for PAT123
+2025-12-19 23:55:13,295 - INFO - Parsed request: {'intent': {'search': False, 'insurance': True, 'slots': True, 'book': True}, 'patient_name': 'Ravi Kumar', 'department': 'Cardiology', 'timeframe': 'next week'}
+2025-12-19 23:55:13,299 - INFO - Checking insurance for Ravi Kumar (Cardiology)
+2025-12-19 23:55:13,301 - INFO - Finding slots for Cardiology (next week)
+2025-12-19 23:55:13,302 - INFO - Booking appointment for PAT123
+2025-12-19 23:55:59,546 - INFO - Parsed request: {'intent': {'search': True, 'insurance': False, 'slots': False, 'book': False}, 'patient_name': 'John Doe', 'department': None, 'timeframe': None}
+2025-12-19 23:55:59,547 - INFO - Searching patient: John Doe
+2025-12-20 00:05:45,726 - INFO - Parsed request: {'intent': {'search': True, 'insurance': False, 'slots': False, 'book': False}, 'patient_name': 'Patient Sasmitha', 'department': None, 'timeframe': None}
+2025-12-20 00:05:45,746 - INFO - Searching patient: Patient Sasmitha \u2192 PAT999
+2025-12-20 00:06:38,047 - INFO - Parsed request: {'intent': {'search': False, 'insurance': True, 'slots': False, 'book': False}, 'patient_name': 'Ravikumr', 'department': 'Cardiology', 'timeframe': None}
+2025-12-20 00:06:38,049 - INFO - Checking insurance for Ravikumr (Cardiology)
+2025-12-20 00:07:31,066 - INFO - Parsed request: {'intent': {'search': False, 'insurance': False, 'slots': True, 'book': False}, 'patient_name': 'Cardiology', 'department': 'Cardiology', 'timeframe': 'next week'}
+2025-12-20 00:07:31,067 - INFO - Finding slots for Cardiology (next week)
+2025-12-20 00:08:27,245 - INFO - Parsed request: {'intent': {'search': False, 'insurance': False, 'slots': True, 'book': True}, 'patient_name': None, 'department': 'Cardiology', 'timeframe': None}
+2025-12-20 00:08:27,247 - INFO - Finding slots for Cardiology (soon)
+2025-12-20 00:08:27,248 - INFO - Booking appointment for PAT123
+2025-12-20 00:09:38,754 - INFO - Parsed request: {'intent': {'search': False, 'insurance': True, 'slots': True, 'book': True}, 'patient_name': 'Ravikumar', 'department': 'Cardiology', 'timeframe': 'next week'}
+2025-12-20 00:09:38,756 - INFO - Checking insurance for Ravikumar (Cardiology)
+2025-12-20 00:09:38,758 - INFO - Finding slots for Cardiology (next week)
+2025-12-20 00:09:38,759 - INFO - Booking appointment for PAT123

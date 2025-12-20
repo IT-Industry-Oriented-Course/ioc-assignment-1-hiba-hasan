@@ -1,0 +1,3 @@
+huggingface-hub
+python-dotenv
+pydantic
